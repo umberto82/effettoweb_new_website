@@ -14,7 +14,7 @@ const projectsData = [
   {
     id: "maurizio-pizzagalli",
     img: 33,
-    mobileImg: null,
+    mobileImg: "/imgs/lavori/lavori-mobile/maurizio-pizzagalli.png",
     title: "Maurizio Pizzagalli",
     tag: "WordPress + Elementor",
     description:
