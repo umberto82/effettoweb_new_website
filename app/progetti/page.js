@@ -7,10 +7,30 @@ import Header from "../../components/Header";
 import Footer from "../../components/Footer";
 import Breadcrumb from "../../components/Breadcrumb";
 
-const realOrder = [27, 22, 28, 24, 25, 21, 31];
+const realOrder = [33, 27, 22, 28, 24, 25, 21, 31];
 const demoOrder = [26, 23, 20, 32];
 
 const projectsData = [
+  {
+    id: "maurizio-pizzagalli",
+    img: 33,
+    mobileImg: null,
+    title: "Maurizio Pizzagalli",
+    tag: "WordPress + Elementor",
+    description:
+      "Sito vetrina per l'esposizione dei quadri dell'artista italiano Maurizio Pizzagalli. Realizzato in WordPress con Elementor base, potenziato con implementazioni custom di plugin gratuiti per ottenere funzionalità avanzate simili a quelle di Elementor Pro.",
+    features: [
+      "WordPress + Elementor",
+      "Gallery opere",
+      "Implementazioni custom",
+      "Plugin gratuiti",
+      "Funzionalità tipo Elementor Pro",
+      "Design elegante",
+      "Canva",
+      "Photoshop",
+    ],
+    screenshots: [],
+  },
   {
     id: "ecommerce-vinili",
     img: 27,
