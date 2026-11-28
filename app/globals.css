@@ -55,8 +55,21 @@ a {
   color: white;
 }
 
+.prof-hero {
+  padding: 150px 24px 80px;
+  background: radial-gradient(
+    ellipse 80% 50% at 50% 0%,
+    rgba(99, 102, 241, 0.07),
+    transparent 70%
+  );
+}
+
 /* =============== RESPONSIVE =============== */
 @media (max-width: 768px) {
+  .prof-hero {
+    padding: 110px 20px 48px !important;
+  }
+
   /* Header */
   .header-pill {
     display: none !important;

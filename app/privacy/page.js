@@ -41,7 +41,7 @@ export default function Privacy() {
             marginBottom: 48,
           }}
         >
-          Ultimo aggiornamento: 10 Luglio 2026
+          Ultimo aggiornamento: 28 Novembre 2026
         </p>
 
         <div
@@ -85,9 +85,12 @@ export default function Privacy() {
             2. Dati Raccolti
           </h2>
           <p>
-            Attraverso il form di contatto raccogliamo: nome, indirizzo email e
-            il contenuto del messaggio che ci invii volontariamente. Non
-            raccogliamo dati sensibili o di navigazione.
+            Attraverso il form di contatto raccogliamo nome, indirizzo email e
+            il contenuto del messaggio che ci invii volontariamente. Attraverso
+            il modulo per la guida gratuita raccogliamo nome, cognome,
+            indirizzo email, nome dello studio (facoltativo), professione e i
+            parametri di provenienza della visita (UTM). Non raccogliamo dati
+            sensibili.
           </p>
 
           <h2
@@ -104,7 +107,9 @@ export default function Privacy() {
           </h2>
           <p>
             I dati raccolti vengono utilizzati esclusivamente per rispondere
-            alla tua richiesta di contatto e per fornirti un preventivo. Non
+            alla tua richiesta di contatto e per fornirti un preventivo. Se
+            presti il consenso, utilizziamo i dati anche per inviarti la guida
+            richiesta e comunicazioni commerciali sui nostri servizi. Non
             utilizziamo i tuoi dati per finalità di marketing senza il tuo
             consenso esplicito.
           </p>
@@ -138,7 +143,37 @@ export default function Privacy() {
               marginBottom: 12,
             }}
           >
-            5. Cookie
+            5. Guida gratuita, newsletter e comunicazioni commerciali
+          </h2>
+          <p>
+            Se richiedi la nostra guida gratuita, trattiamo nome, cognome,
+            email, nome dello studio e professione per inviarti la guida e,
+            previo tuo consenso, comunicazioni commerciali sui nostri servizi.
+            La base giuridica è il consenso (art. 6, par. 1, lett. a, GDPR),
+            raccolto con una casella non preselezionata. L&apos;iscrizione è
+            confermata con il meccanismo del double opt-in: ricevi un&apos;email
+            e l&apos;iscrizione diventa attiva solo dopo il tuo clic.
+          </p>
+          <p>
+            Per l&apos;invio ci avvaliamo di Brevo (Sendinblue SAS, Francia),
+            che tratta i dati come responsabile del trattamento per nostro
+            conto. Ogni email contiene un link per annullare l&apos;iscrizione e
+            puoi revocare il consenso in qualsiasi momento scrivendo a
+            umberto@effettoweb.com. Conserviamo i dati fino alla revoca del
+            consenso e comunque non oltre 24 mesi dall&apos;ultima interazione.
+          </p>
+
+          <h2
+            style={{
+              fontFamily: "var(--font-instrument-serif), serif",
+              fontSize: 22,
+              fontWeight: 400,
+              color: "#0f0f1a",
+              marginTop: 32,
+              marginBottom: 12,
+            }}
+          >
+            6. Cookie
           </h2>
           <p>
             Questo sito utilizza esclusivamente cookie tecnici necessari al
@@ -156,7 +191,7 @@ export default function Privacy() {
               marginBottom: 12,
             }}
           >
-            6. I Tuoi Diritti
+            7. I Tuoi Diritti
           </h2>
           <p>
             In qualsiasi momento puoi richiedere l&apos;accesso, la modifica o
@@ -175,7 +210,7 @@ export default function Privacy() {
               marginBottom: 12,
             }}
           >
-            7. Modifiche
+            8. Modifiche
           </h2>
           <p>
             Questa informativa può essere aggiornata nel tempo. Ti invitiamo a

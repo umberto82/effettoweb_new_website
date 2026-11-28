@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
@@ -15,16 +15,7 @@ const navLinks = [
 
 export default function Header() {
   const pathname = usePathname();
-  const [active, setActive] = useState(pathname);
   const [menuOpen, setMenuOpen] = useState(false);
-
-  useEffect(() => {
-    setActive(pathname);
-  }, [pathname]);
-
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
 
   return (
     <header
@@ -51,7 +42,6 @@ export default function Header() {
       >
         <Link
           href="/"
-          onClick={() => setActive("/")}
           style={{ display: "flex", alignItems: "center" }}
           className="header-logo"
         >
@@ -93,13 +83,12 @@ export default function Header() {
           <Link
             key={link.href}
             href={link.href}
-            onClick={() => setActive(link.href)}
             style={{
               padding: "8px 16px",
               borderRadius: 24,
               fontSize: 14,
-              fontWeight: active === link.href ? 600 : 500,
-              color: active === link.href ? "#0f0f1a" : "#888888",
+              fontWeight: pathname === link.href ? 600 : 500,
+              color: pathname === link.href ? "#0f0f1a" : "#888888",
               transition: "color 0.2s, font-weight 0.2s",
             }}
           >
@@ -245,13 +234,14 @@ export default function Header() {
               {navLinks.map((link) => (
                 <Link
                   key={link.href}
-                  href={link.href}
-                  style={{
-                    padding: "14px 24px",
-                    borderRadius: 16,
-                    fontSize: 16,
-                    fontWeight: active === link.href ? 600 : 400,
-                    color: active === link.href ? "#0f0f1a" : "#666",
+                    href={link.href}
+                    onClick={() => setMenuOpen(false)}
+                    style={{
+                      padding: "14px 24px",
+                      borderRadius: 16,
+                      fontSize: 16,
+                      fontWeight: pathname === link.href ? 600 : 400,
+                      color: pathname === link.href ? "#0f0f1a" : "#666",
                     transition: "background 0.2s",
                   }}
                 >

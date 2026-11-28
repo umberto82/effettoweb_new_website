@@ -1,27 +1,46 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useSyncExternalStore } from "react";
 import Link from "next/link";
 
+const STORAGE_KEY = "cookie-choice";
+const listeners = new Set();
+
+function subscribe(listener) {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+}
+
+function emitChange() {
+  listeners.forEach((listener) => listener());
+}
+
+function getSnapshot() {
+  return localStorage.getItem(STORAGE_KEY);
+}
+
+function getServerSnapshot() {
+  return "pending";
+}
+
 export default function CookieBanner() {
-  const [visible, setVisible] = useState(false);
+  const choice = useSyncExternalStore(
+    subscribe,
+    getSnapshot,
+    getServerSnapshot
+  );
 
-  useEffect(() => {
-    const choice = localStorage.getItem("cookie-choice");
-    if (!choice) setVisible(true);
-  }, []);
-
-  const accept = () => {
-    localStorage.setItem("cookie-choice", "accepted");
-    setVisible(false);
+  const setChoice = (value) => {
+    localStorage.setItem(STORAGE_KEY, value);
+    emitChange();
   };
 
-  const reject = () => {
-    localStorage.setItem("cookie-choice", "rejected");
-    setVisible(false);
-  };
+  const accept = () => setChoice("accepted");
+  const reject = () => setChoice("rejected");
 
-  if (!visible) return null;
+  if (choice) return null;
 
   return (
     <div
