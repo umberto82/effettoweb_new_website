@@ -14,20 +14,20 @@ export const metadata = {
 
 const GUIDES = {
   Avvocato: {
-    href: "/guides/guida-studi-legali.pdf",
+    href: "/guides/guida-studi-legali.pdf?v=2",
     label: "studi legali",
   },
   "Studio medico": {
-    href: "/guides/guida-studi-medici.pdf",
+    href: "/guides/guida-studi-medici.pdf?v=2",
     label: "studi medici",
   },
   Commercialista: {
-    href: "/guides/guida-commercialisti.pdf",
+    href: "/guides/guida-commercialisti.pdf?v=2",
     label: "commercialisti",
   },
   Altro: {
-    href: "/guides/guida-professionisti.pdf",
-    label: "professionisti",
+    href: "/guides/guida-professionisti.pdf?v=2",
+    label: "attività e studi",
   },
 };
 
